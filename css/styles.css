@@ -1,0 +1,15 @@
+img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50px;
+  float: left;
+  margin-right: 10px;
+}
+
+.username {
+  font-weight: bold;
+  color: rgb(63, 120, 178);
+}
+.postitus {
+  font-family: Arial, Helvetica, sans-serif;
+}
