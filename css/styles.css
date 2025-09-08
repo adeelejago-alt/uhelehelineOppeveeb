@@ -1,15 +1,68 @@
+h1 {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-weight: bolder;
+  text-align: center;
+  text-transform: uppercase;
+  color: #382633;
+}
+h2 {
+  text-align: center;
+}
+
+.kommentaar {
+  text-align: center;
+}
+.navigatsioon {
+  display: flex;
+  justify-content: center;
+}
+
+.nupp {
+  display: flex;
+  justify-content: center;
+  margin-right: 30px;
+}
+
+a:link,
+a:visited {
+  background-color: #b4caa0;
+  border-radius: 10px;
+  color: white;
+  padding: 14px 25px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+
+a:hover,
+a:active {
+  background-color: rgb(255, 255, 255);
+  color: black;
+}
+
+#sissejuhatus {
+  border-radius: 5px;
+}
 img {
   width: 100px;
   height: 100px;
   border-radius: 50px;
   float: left;
-  margin-right: 10px;
+  margin-right: 20px;
+  margin-top: 1px;
 }
 
 .username {
   font-weight: bold;
-  color: rgb(63, 120, 178);
+  color: #382633;
 }
 .postitus {
-  font-family: Arial, Helvetica, sans-serif;
+  margin-bottom: 35px;
+  color: #382633;
+}
+
+.visiitkaart {
+  border: 1.5px solid rgb(156, 179, 182);
+  background-color: #b4caa0;
+  border-radius: 50px;
 }

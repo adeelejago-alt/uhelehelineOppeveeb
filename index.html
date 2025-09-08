@@ -11,9 +11,64 @@
     <title>uheleheline oppeveeb</title>
     <link rel="stylesheet" href="css/styles.css" />
   </head>
+
   <body>
-    <img src="pildid/profiil.png" alt="profiilipilt" />
-    <p class="username">@adeeleJago</p>
-    <p class="postitus">mis siin on, <em>ma</em> ei tea</p>
+    <header>
+      <h1>pealkiri</h1>
+      <nav aria-label="pohinavigatsioon" class="navigatsioon">
+        <a href="#sissejuhatus">Sissejuhatus</a>
+        <a href="#teooria">Teooria</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+    </header>
+    <main>
+      <section id="sissejuhatus">
+        <h2>Sissejuhatus</h2>
+        <p class="kommentaar">mis on HTML?</p>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint
+          praesentium ipsum minus earum, et fugiat error voluptates rem libero
+          ea dignissimos soluta, repellendus qui odit in culpa tenetur deserunt
+          nobis!
+        </p>
+        <div class="nupp">
+          <a
+            href="https://css-tricks.com/snippets/css/a-guide-to-flexbox/#aa-background"
+            target="_blank"
+            >CSS tricks</a
+          >
+        </div>
+        <p>
+          Siin on kasutatud väga mugav target="_blank" - avab uues aknas või
+          uuel lehel
+        </p>
+      </section>
+      <section id="teooria">
+        <h2>Teooria</h2>
+        <p class="kommentaar">VÄGA OLULINE</p>
+        <p>
+          <strong>HEADER</strong> - Lehe või sektsiooni päis. Tavaliselt
+          sisaldab logo, pealkirja või navigeerimist.
+        </p>
+        <p>
+          <strong>NAV</strong> - spetsiaalne ala, kus paiknevad
+          navigeerimislingid. Ekraanilugejad tunnevad selle ära kui
+          navigeerimise bloki.
+        </p>
+        <p>
+          <strong>SECTION</strong> - temaatiline sisublokk, millel on oma
+          pealkiri (< h2 > jne). Näiteks „Meist“, „Teenused“.
+        </p>
+      </section>
+    </main>
+    <footer>
+      <section id="kontakt">
+        <div class="visiitkaart">
+          <img src="pildid/profiil.png" alt="profiilipilt" />
+          <p class="username">Adeele Jago</p>
+          <p class="postitus">UX25 õpilane VOCOs</p>
+        </div>
+      </section>
+    </footer>
   </body>
 </html>
