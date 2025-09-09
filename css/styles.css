@@ -1,3 +1,7 @@
+body {
+  margin: 0;
+}
+
 h1 {
   font-family: Georgia, "Times New Roman", Times, serif;
   font-weight: bolder;
@@ -5,10 +9,14 @@ h1 {
   text-transform: uppercase;
   color: #382633;
 }
-h2 {
-  text-align: center;
-}
 
+h3 {
+  font-size: 25px;
+}
+.nimi {
+  text-align: center;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
 .kommentaar {
   text-align: center;
 }
@@ -17,33 +25,88 @@ h2 {
   justify-content: center;
 }
 
+section {
+  width: 100vw;
+}
+.heroimage {
+  background-size: cover;
+  height: 800px;
+  position: relative;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+}
+
+.herotext {
+  margin-top: 30px;
+  text-align: center;
+  font-size: 50px;
+  position: absolute;
+  top: 60%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+}
+
 .nupp {
   display: flex;
   justify-content: center;
-  margin-right: 30px;
 }
-
-a:link,
-a:visited {
-  background-color: #b4caa0;
-  border-radius: 10px;
+.ulemine:link,
+.ulemine:visited {
+  background-color: #289cb9;
   color: white;
   padding: 14px 25px;
   text-align: center;
   text-decoration: none;
   display: inline-block;
 }
-
-a:hover,
-a:active {
+.ulemine:hover,
+.ulemine:active {
   background-color: rgb(255, 255, 255);
-  color: black;
+  color: #289cb9;
+}
+.lehesees:link,
+.lehesees:visited {
+  background-color: #289cb9;
+  color: white;
+  padding: 14px 25px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  border-radius: 50px;
+}
+.lehesees:hover,
+.lehesees:active {
+  background-color: rgb(255, 255, 255);
+  color: #289cb9;
+}
+
+.koodipilt {
+  width: 100px;
+  height: 100px;
+  margin-top: 5px;
+}
+.eraldi:link,
+.eraldi:visited {
+  opacity: 0.5;
+}
+
+.eraldi:hover,
+.eraldi:active {
+  opacity: 1;
 }
 
 #sissejuhatus {
   border-radius: 5px;
+  text-align: center;
 }
-img {
+
+.koodipilt {
+  height: 200px;
+  width: 400px;
+}
+.metsas {
   width: 100px;
   height: 100px;
   border-radius: 50px;
@@ -51,7 +114,9 @@ img {
   margin-right: 20px;
   margin-top: 1px;
 }
-
+.teooria {
+  text-align: center;
+}
 .username {
   font-weight: bold;
   color: #382633;
@@ -65,4 +130,12 @@ img {
   border: 1.5px solid rgb(156, 179, 182);
   background-color: #b4caa0;
   border-radius: 50px;
+  margin-bottom: 20px;
+}
+.pildidvalja {
+  border-top: 1.5px solid #8bc3c8;
+  border-bottom: 1.5px solid #8bc3c8;
+  display: flex;
+  background-color: #d3dddf;
+  justify-content: space-around;
 }

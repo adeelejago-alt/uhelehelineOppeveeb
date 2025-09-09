@@ -14,14 +14,25 @@
 
   <body>
     <header>
-      <h1>pealkiri</h1>
+      <h1>html ja css</h1>
       <nav aria-label="pohinavigatsioon" class="navigatsioon">
-        <a href="#sissejuhatus">Sissejuhatus</a>
-        <a href="#teooria">Teooria</a>
-        <a href="#kontakt">Kontakt</a>
+        <a href="#sissejuhatus" class="ulemine">Sissejuhatus</a>
+        <a href="#teooria" class="ulemine">Teooria</a>
+        <a href="#kontakt" class="ulemine">Kontakt</a>
       </nav>
     </header>
     <main>
+      <section>
+        <img
+          src="pildid/vesi.webp"
+          alt="Õppeveebi kangelaspilt"
+          class="heroimage"
+        />
+        <div class="herotext">
+          <h2 class="nimi">ADEELE JAGO</h2>
+          <h3>väga oluline info jällegi</h3>
+        </div>
+      </section>
       <section id="sissejuhatus">
         <h2>Sissejuhatus</h2>
         <p class="kommentaar">mis on HTML?</p>
@@ -31,10 +42,15 @@
           ea dignissimos soluta, repellendus qui odit in culpa tenetur deserunt
           nobis!
         </p>
+        <p>
+          PALUN ÄRA KASUTA ATRIBUUTE CSSI STYLINGUS, need samad nupud juba
+          keerasid taha mulle
+        </p>
         <div class="nupp">
           <a
             href="https://css-tricks.com/snippets/css/a-guide-to-flexbox/#aa-background"
             target="_blank"
+            class="lehesees"
             >CSS tricks</a
           >
         </div>
@@ -43,7 +59,19 @@
           uuel lehel
         </p>
       </section>
-      <section id="teooria">
+      <section class="pildidvalja">
+        <a href="https://www.w3schools.com/html/default.asp" class="eraldi">
+          <img src="pildid/eritihea.jpeg" alt="koodi pilt" class="koodipilt" />
+        </a>
+        <a href="" class="eraldi">
+          <img
+            src="pildid/cssvaja.webp"
+            alt="veel koodi pilt"
+            class="koodipilt"
+          />
+        </a>
+      </section>
+      <section id="teooria" class="teooria">
         <h2>Teooria</h2>
         <p class="kommentaar">VÄGA OLULINE</p>
         <p>
@@ -59,12 +87,16 @@
           <strong>SECTION</strong> - temaatiline sisublokk, millel on oma
           pealkiri (< h2 > jne). Näiteks „Meist“, „Teenused“.
         </p>
+        <p>
+          Backround pildiks saab teha: background-image:
+          url("../images/pilt.png")
+        </p>
       </section>
     </main>
     <footer>
       <section id="kontakt">
         <div class="visiitkaart">
-          <img src="pildid/profiil.png" alt="profiilipilt" />
+          <img src="pildid/profiil.png" alt="profiilipilt" class="metsas" />
           <p class="username">Adeele Jago</p>
           <p class="postitus">UX25 õpilane VOCOs</p>
         </div>
