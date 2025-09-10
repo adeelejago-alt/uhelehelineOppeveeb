@@ -14,11 +14,12 @@
 
   <body>
     <header>
-      <h1>html ja css</h1>
+      <h1>&#8461;&#8504;&#8499;&#8515; &#8523; &#169;ss</h1>
       <nav aria-label="pohinavigatsioon" class="navigatsioon">
         <a href="#sissejuhatus" class="ulemine">Sissejuhatus</a>
         <a href="#teooria" class="ulemine">Teooria</a>
         <a href="#kontakt" class="ulemine">Kontakt</a>
+       
       </nav>
     </header>
     <main>
@@ -28,6 +29,7 @@
           alt="Õppeveebi kangelaspilt"
           class="heroimage"
         />
+        
         <div class="herotext">
           <h2 class="nimi">ADEELE JAGO</h2>
           <h3>väga oluline info jällegi</h3>
@@ -58,10 +60,36 @@
           Siin on kasutatud väga mugav target="_blank" - avab uues aknas või
           uuel lehel
         </p>
+        <svg class="piltsvg">
+        <defs>
+            <linearGradient id="grad1" x1="0%" y1="0%" 
+                            x2="100%" y2="0%">
+                <stop offset="0%" class="varvivarkalgus"/>
+                <stop offset="100%" 
+                      class="varvivark"/>
+            </linearGradient>
+        </defs>
+        <ellipse cx="165" cy="80" rx="80" 
+                 ry="80" fill="url(#grad1)" />
+        <text fill="#ffffff" font-size="22" 
+              font-family="ARIAL" x="120" y="110">
+            2007 logo
+        </text>
+        </svg>
       </section>
       <section class="pildidvalja">
-        <a href="https://www.w3schools.com/html/default.asp" class="eraldi">
+        <a
+          href="https://www.w3schools.com/html/default.asp"
+          class="eraldi"
+          target="_blank"
+        >
           <img src="pildid/eritihea.jpeg" alt="koodi pilt" class="koodipilt" />
+        </a>
+        <a>
+          <video class="video" autoplay loop>
+            <source src="pildid/olulinevideo.mp4" />
+            no ei tööta see video sul.
+          </video>
         </a>
         <a href="" class="eraldi">
           <img
@@ -71,6 +99,7 @@
           />
         </a>
       </section>
+      <div class="kast">
       <section id="teooria" class="teooria">
         <h2>Teooria</h2>
         <p class="kommentaar">VÄGA OLULINE</p>
@@ -81,16 +110,26 @@
         <p>
           <strong>NAV</strong> - spetsiaalne ala, kus paiknevad
           navigeerimislingid. Ekraanilugejad tunnevad selle ära kui
-          navigeerimise bloki.
+          navigeerimise bloki. Sellel lehel leiad need üleval, pealkirja all.
         </p>
         <p>
           <strong>SECTION</strong> - temaatiline sisublokk, millel on oma
-          pealkiri (< h2 > jne). Näiteks „Meist“, „Teenused“.
+          pealkiri (&lt;h2&gt; jne). Näiteks „Meist“, „Teenused“.
         </p>
         <p>
           Backround pildiks saab teha: background-image:
-          url("../images/pilt.png")
+          url("../images/pilt.png")ß
         </p>
+        <p>
+          Pildid - see on juba huvitav teema :C
+        </p>
+        <p>
+          &lt;img src="..." alt="..."&gt; – kõige tavalisem viis pildi lisamiseks. Alt-tekst on kohustuslik ligipääsetavuse jaoks.
+        </p>
+        <p>
+          PS - siin on mega lahedad sümbolid päris bracketite asemel (loe: vaata inspectiga)
+        </p>
+      </div>
       </section>
     </main>
     <footer>

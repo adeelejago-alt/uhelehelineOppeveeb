@@ -83,7 +83,7 @@ section {
 }
 
 .koodipilt {
-  width: 100px;
+  width: 120px;
   height: 100px;
   margin-top: 5px;
 }
@@ -102,9 +102,9 @@ section {
   text-align: center;
 }
 
-.koodipilt {
-  height: 200px;
-  width: 400px;
+.video {
+  width: 120px;
+  height: 100px;
 }
 .metsas {
   width: 100px;
@@ -136,6 +136,27 @@ section {
   border-top: 1.5px solid #8bc3c8;
   border-bottom: 1.5px solid #8bc3c8;
   display: flex;
-  background-color: #d3dddf;
-  justify-content: space-around;
+  background-color: #289cb9;
+  justify-content: center;
+}
+.box {
+  border: 4px solid #f76707;
+  border-radius: 5px;
+  padding: 10px;
+  inline-size: 150px;
+  overflow-wrap: break-word;
+}
+.varvivark {
+  stop-color: #289cb9;
+  stop-opacity: 1;
+}
+
+.varvivarkalgus {
+  stop-color: aliceblue;
+  stop-opacity: 1;
+}
+.piltsvg {
+  height: 10;
+  width: 20;
+  background-color: #f76707;
 }
