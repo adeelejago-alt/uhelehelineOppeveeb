@@ -83,8 +83,8 @@ section {
 }
 
 .koodipilt {
-  width: 120px;
-  height: 100px;
+  width: 170px;
+  height: 140px;
   margin-top: 5px;
 }
 .eraldi:link,
@@ -103,8 +103,9 @@ section {
 }
 
 .video {
-  width: 120px;
-  height: 100px;
+  width: 200px;
+  height: 200px;
+  
 }
 .metsas {
   width: 100px;
@@ -139,18 +140,15 @@ section {
   background-color: #289cb9;
   justify-content: center;
 }
-.box {
-  border: 4px solid #f76707;
-  border-radius: 5px;
-  padding: 10px;
-  inline-size: 150px;
-  overflow-wrap: break-word;
-}
+
 .varvivark {
   stop-color: #289cb9;
   stop-opacity: 1;
 }
 
+.olulineinfo {
+    border-top: 1.5px solid #d604f1;
+}
 .varvivarkalgus {
   stop-color: aliceblue;
   stop-opacity: 1;
@@ -158,5 +156,6 @@ section {
 .piltsvg {
   height: 10;
   width: 20;
-  background-color: #f76707;
+  float: inline-end;
+ 
 }
