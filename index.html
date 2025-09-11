@@ -35,7 +35,7 @@
           <h3>väga oluline info jällegi</h3>
         </div>
       </section>
-      <section id="sissejuhatus">
+      <section id="sissejuhatus" class="sissejuhatus">
         <h2>Sissejuhatus</h2>
         <p class="kommentaar">mis on HTML?</p>
         <svg class="piltsvg">
@@ -55,11 +55,10 @@
         </text>
         </svg>
         <p>
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint
-          praesentium ipsum minus earum, et fugiat error voluptates rem libero
-          ea dignissimos soluta, repellendus qui odit in culpa tenetur deserunt
-          nobis!
+          HTML loob struktuuri (skeleti), CSS annab välimuse. Standardid tagavad, et kood töötab kõikjal. <br>
+          <strong>Veebileht koosneb alati kahest suuremast osast: </strong><br> päisest (&lt;head&gt;) ja sisust (&lt;body&gt;). Kõige ülal on deklaratsioon <br> &lt;!doctype html&gt;, mis ütleb brauserile, et dokument järgib HTML5 standardit. See väldib nn quirks-modei,<br>kus brauserid püüavad vana koodi "arvata".
         </p>
+
         <p>
           PALUN ÄRA KASUTA ATRIBUUTE CSSI STYLINGUS, need samad nupud juba
           keerasid taha mulle
@@ -76,30 +75,16 @@
           Siin on kasutatud väga mugav target="_blank" - avab uues aknas või
           uuel lehel
         </p>
-        
-      </section>
-      <section class="pildidvalja">
-        <a
-          href="https://www.w3schools.com/html/default.asp"
-          class="eraldi"
-          target="_blank"
-        >
-          <img src="pildid/eritihea.jpeg" alt="koodi pilt" class="koodipilt" />
-        </a>
-        <a href="" class="eraldi">
-          <img
-            src="pildid/cssvaja.webp"
-            alt="veel koodi pilt"
-            class="koodipilt"
-          />
-        </a>
-      </section>
-      <a>
+           <a>
           <video class="video" autoplay loop>
             <source src="pildid/olulinevideo.mp4" />
             no ei tööta see video sul.
           </video>
         </a>
+      </section>
+      
+   
+    
       <div class="box">
       <section id="teooria" class="teooria">
         <h2>Teooria</h2>
@@ -130,18 +115,30 @@
         </p>
         <p>
           Backround pildiks saab teha: background-image:
-          url("../images/pilt.png")ß
-        </p>
-        <p>
-          Pildid - see on juba huvitav teema :C
-        </p>
-        <p>
+          url("../images/pilt.png") <br>
+          Pildid - see on juba huvitav teema :C <br>
           &lt;img src="..." alt="..."&gt; – kõige tavalisem viis pildi lisamiseks. <br> Alt-tekst on kohustuslik ligipääsetavuse jaoks.
         </p>
-        <p>
           PS - siin on mega lahedad sümbolid päris bracketite asemel, muidu nad hakkavad segama koodi.
         </p>
       </div>
+      </section>
+      <section class="pildidvalja">
+      
+        <a
+          href="https://www.w3schools.com/html/default.asp"
+          class="eraldi"
+          target="_blank"
+        >
+          <img src="pildid/eritihea.jpeg" alt="koodi pilt" class="koodipilt" />
+        </a>
+        <a href=#sissejuhatus class="eraldi">
+          <img
+            src="pildid/cssvaja.webp"
+            alt="veel koodi pilt"
+            class="koodipilt"
+          />
+        </a>
       </section>
     </main>
     <footer>
