@@ -14,15 +14,7 @@
 
   <body>
     <header>
-      <h1>HTML JA CSS</h1>
-      <nav aria-label="pohinavigatsioon" class="navigatsioon">
-        <a href="#sissejuhatus" class="ulemine">Sissejuhatus</a>
-        <a href="#teooria" class="ulemine">Teooria</a>
-        <a href="#kontakt" class="ulemine">Kontakt</a>
        
-      </nav>
-    </header>
-    <main>
       <section>
         <img
           src="pildid/vesi.webp"
@@ -34,7 +26,17 @@
           <h2 class="nimi">ADEELE JAGO</h2>
           <h3>väga oluline info jällegi</h3>
         </div>
+
       </section>
+     <nav aria-label="pohinavigatsioon" class="navigatsioon">
+        <a href="#sissejuhatus" class="ulemine">Sissejuhatus</a>
+        <a href="#teooria" class="ulemine">Teooria</a>
+        <a href="#materjalid" class="ulemine">Materjalid</a>
+        <a href="#kontakt" class="ulemine">Kontakt</a>
+      </nav>
+    </header>
+    <main>
+    
       <section id="sissejuhatus" class="sissejuhatus">
         <h2>Sissejuhatus</h2>
         <p class="kommentaar">mis on HTML?</p>
@@ -81,6 +83,13 @@
             no ei tööta see video sul.
           </video>
         </a>
+        <p>
+          Vajuta "mängi" nupule, et kuulata heli:
+        </p>
+        <audio controls autoplay loop >
+  <source src="pildid/taust.mp3">
+Your browser does not support the audio element.
+</audio>
       </section>
       
    
@@ -123,8 +132,10 @@
         </p>
       </div>
       </section>
-      <section class="pildidvalja">
-      
+      <section id="materjalid">
+      <div class="card-container"> 
+        <div class="card">
+          <h3>W3SCHOOLS</h3>
         <a
           href="https://www.w3schools.com/html/default.asp"
           class="eraldi"
@@ -132,13 +143,19 @@
         >
           <img src="pildid/eritihea.jpeg" alt="koodi pilt" class="koodipilt" />
         </a>
-        <a href=#sissejuhatus class="eraldi">
+        <p>Hea leht, kust kindlasti leiad midagi vajalikku</p>
+        </div>
+        <div class="card">
+          <h3>TAGASI ÜLES</h3>
+        <a href="#" alt="koodi pilt" class="eraldi">
           <img
             src="pildid/cssvaja.webp"
             alt="veel koodi pilt"
-            class="koodipilt"
           />
         </a>
+        <p>Loe kõik uuesti ja mõtle veel</p>
+        </div>
+      </div>
       </section>
     </main>
     <footer>
@@ -150,5 +167,7 @@
         </div>
       </section>
     </footer>
-  </body>
+
+
+    </body>
 </html>

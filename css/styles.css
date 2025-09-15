@@ -12,6 +12,7 @@ h1 {
 
 h3 {
   font-size: 25px;
+  text-align: center;
 }
 .nimi {
   font-size: 3.5rem;
@@ -22,6 +23,7 @@ h3 {
   text-align: center;
 }
 .navigatsioon {
+  position: relative;
   display: flex;
   justify-content: center;
 }
@@ -31,25 +33,73 @@ section {
   width: 100vw;
 }
 
-.sissejuhatus {
-}
 .heroimage {
   background-size: cover;
   height: 800px;
+  width: 100%;
   position: relative;
   background-position: center;
   background-repeat: no-repeat;
-  width: 100%;
+  transform: translateX(-100%);
+  opacity: 0;
+  animation: slideIn 1s forwards ease-out;
+}
+
+@keyframes slideIn {
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
 }
 
 .herotext {
   text-align: center;
   font-size: 50px;
   position: absolute;
-  top: 60%;
+  top: 45%;
   left: 50%;
   transform: translate(-50%, -50%);
   color: white;
+}
+
+.card-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.card p {
+  text-align: center;
+  padding: 2%;
+}
+.card {
+  background-color: #e6e6e6;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  width: 300px;
+  transition: transform 0.3s ease;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: slideUpFadeIn 0.8s forwards ease-out;
+}
+.card:nth-child(2) {
+  animation-delay: 0.3s;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+@keyframes slideUpFadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
 .ulemine:link,
@@ -83,8 +133,6 @@ section {
 }
 
 .koodipilt {
-  width: 100%;
-  height: 100%;
   margin-top: 5px;
 }
 .eraldi:link,
@@ -107,6 +155,7 @@ section {
   width: 50%;
   height: 50%;
 }
+
 .metsas {
   width: 100px;
   height: 100px;
@@ -129,19 +178,11 @@ section {
 }
 
 .visiitkaart {
-  border: 1.5px solid rgb(156, 179, 182);
-  background-color: #b4caa0;
   border-radius: 50px;
   margin-bottom: 20px;
-}
-.pildidvalja {
-  border-top: 1.5px solid #8bc3c8;
-  border-bottom: 1.5px solid #8bc3c8;
-  display: flex;
-  background-color: #289cb9;
-  justify-content: center;
-  display: flex;
-  flex-direction: column;
+  padding: 30px;
+  border: 1.5px solid rgb(156, 179, 182);
+  background-color: #b4caa0;
 }
 
 .varvivark {
@@ -160,5 +201,5 @@ section {
 .piltsvg {
   height: 10;
   width: 20;
-  float: inline-end;
+  float: inline-start;
 }
